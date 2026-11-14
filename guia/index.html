@@ -262,7 +262,7 @@
     <p>Na raiz do repositório. Pega o próximo <code>pendente</code> do <code>serie/episodios.csv</code>, copia a demo e escreve o <code>episodio.js</code> com os campos da linha e uma semente nova.</p>
 <pre><span class="k">cd</span> ..
 <span class="k">node</span> serie/serie.mjs                   <span class="c"># lista os episódios</span>
-<span class="k">node</span> serie/serie.mjs novo              <span class="c"># sem nome: o próximo pendente</span>
+<span class="c"># node serie/serie.mjs novo  → sem nome: o próximo pendente</span>
 <span class="k">node</span> serie/serie.mjs novo 25-circulos  <span class="c"># ou um pelo nome: cria episodios/&lt;data&gt;-25-circulos/</span>
 <span class="k">cd</span> episodios/*-25-circulos
 <span class="k">node</span> ferramentas/som.mjs

@@ -262,7 +262,7 @@
     <p>From the repository root. It picks the next <code>pendente</code> from <code>serie/episodios.csv</code>, copies the demo, and writes <code>episodio.js</code> with the row's fields and a new seed.</p>
 <pre><span class="k">cd</span> ..
 <span class="k">node</span> serie/serie.mjs                   <span class="c"># lists the episodes</span>
-<span class="k">node</span> serie/serie.mjs novo              <span class="c"># no name: the next pending one</span>
+<span class="c"># node serie/serie.mjs novo  → no name: the next pending one</span>
 <span class="k">node</span> serie/serie.mjs novo 25-circulos  <span class="c"># or one by name: creates episodios/&lt;data&gt;-25-circulos/</span>
 <span class="k">cd</span> episodios/*-25-circulos
 <span class="k">node</span> ferramentas/som.mjs
