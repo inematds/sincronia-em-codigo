@@ -112,7 +112,7 @@
   table.t th{font-family:Sora;color:var(--amb);font-weight:600}
   .aviso{border-left:3px solid var(--amb);background:var(--card);padding:14px 16px;border-radius:0 12px 12px 0;color:var(--mut);margin-top:18px}
   @media(max-width:600px){table.t,table.t tbody,table.t tr,table.t td{display:block;width:100%} table.t tr:first-child{display:none} table.t tr{padding:10px 0;border-bottom:1px solid var(--line)} table.t td{border:none;padding:2px 0} table.t td code{overflow-wrap:normal;word-break:break-word}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -150,7 +150,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Em vídeo feito com código, o problema mais comum é o descompasso: o som chega um pouco antes, o número na tela não bate com a animação, e cada episódio novo exige mexer em tudo de novo. Este kit junta três ideias que resolvem isso: <strong>um relógio único</strong> (uma lista de eventos com tempo, que a imagem, o contador e o som leem), <strong>som feito em código</strong> (batidas, estalos e pancadas gerados na hora, sem banco de efeitos) e <strong>série trocando uma linha</strong> (cada episódio é uma cópia do molde em que só um arquivo muda). Vem com uma demo pronta em HyperFrames. Para usar: Node.js e ffmpeg.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Uma lista de tempos comanda imagem, contador e som; episódio novo é trocar uma linha" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -228,6 +228,45 @@
 ]);
 <span class="c">// na imagem:  R.contar(t, 'batida')  →  o número do contador</span>
 <span class="c">// no som:     for (const e of R.eventos) mix.poe(batida(s), e.t, 0)</span></pre>
+</div></section>
+
+<!-- SEM-IA: Som, episódios e vídeo são feitos por programas no seu computador, sem chamar IA nem API paga. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que você precisa ter</h2>
+<p class="sub">Nada: o guia e o kit são gratuitos e de código aberto. Você precisa de um computador com Node.js, git e ffmpeg, que são grátis, e de internet para baixar as peças. Não há assinatura, crédito nem cobrança por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 O que você usa</h3><p>O Node.js gera o som e cria os episódios, o ffmpeg ajusta o volume e o HyperFrames monta o vídeo. Tudo roda no seu computador, sem gastar IA.</p></div>
+</div>
+<p class="cu-n">Se você preferir pedir a uma IA que escreva ou adapte o código, isso é opcional e gasta o limite do seu plano nela.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para fazer vídeos com código em que imagem, contador e som seguem a mesma lista de tempos, e para criar episódios novos a partir de um molde. Para isso, você recebe tudo o que está na lista abaixo. As peças ficam numa pasta só e rodam no seu computador, com Node.js e ffmpeg; você usa direto ou pede para a sua IA usar.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Relógio único</strong><span>guarda os eventos do vídeo numa lista e responde, em cada instante, quantos já passaram e qual vem depois.</span></div></li>
+<li><div><strong>Ritmos e sorteio fixo</strong><span>espalha as batidas em ritmo constante, acelerando ou freando, e repete o mesmo sorteio a cada vez.</span></div></li>
+<li><div><strong>Sons feitos em código</strong><span>gera sete sons, como batida, fatia, estalo, baque e plop, sem usar banco de efeitos.</span></div></li>
+<li><div><strong>Mesa de mixagem</strong><span>põe cada som no tempo e no lado certos, grava o áudio e ajusta o volume para rede social.</span></div></li>
+<li><div><strong>Criador de episódios</strong><span>copia o molde, troca só os dados do episódio e anota em que etapa ele está, de pendente a publicado.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Demo 100 batidas</strong><span>mostra uma grade que acende casa por casa, com contador e barra, num vídeo vertical de 20 segundos.</span></div></li>
+<li><div><strong>Som da demo</strong><span>lê a mesma lista de tempos da imagem e põe uma batida de madeira em cada casa que acende.</span></div></li>
+<li><div><strong>Planilha de episódios</strong><span>traz quatro episódios de exemplo, com título, quantidade, cor e forma, para você trocar pelos seus.</span></div></li>
+<li><div><strong>Ajustes da série</strong><span>define qual pasta é o molde, onde os episódios são criados e o que fica fora da cópia.</span></div></li>
+<li><div><strong>Copiador do kit</strong><span>leva o relógio e os sons para dentro de outro projeto seu de vídeo em HyperFrames, que faz vídeo com código.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

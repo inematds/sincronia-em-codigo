@@ -22,6 +22,32 @@ npx --yes hyperframes@0.9.37 check
 npx --yes hyperframes@0.9.37 render . -o renders/exemplo.mp4 --fps 30
 ```
 
+## Cuánto cuesta
+
+Nada: la guía y el kit son gratuitos y de código abierto. Necesitas una computadora con Node.js, git y ffmpeg, que son gratis, e internet para descargar las piezas. No hay suscripción, créditos ni cobro por uso.
+
+- **📦 Lo que usas:** Node.js genera el sonido y crea los episodios, ffmpeg ajusta el volumen y HyperFrames arma el video. Todo se ejecuta en tu computadora, sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a hacer videos con código en los que la imagen, el contador y el sonido siguen la misma lista de tiempos, y a crear episodios nuevos a partir de una plantilla. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Reloj único](relogio/relogio.js)**: guarda los eventos del video en una lista y responde, en cada instante, cuántos ya pasaron y cuál viene después.
+- **[Ritmos y sorteo fijo](relogio/relogio.js)**: reparte los golpes a ritmo constante, acelerando o frenando, y repite el mismo sorteo cada vez.
+- **[Sonidos hechos en código](som/sintese.mjs)**: genera siete sonidos, como golpe, corte, crujido, porrazo y plop, sin usar banco de efectos.
+- **[Mesa de mezcla](som/sintese.mjs)**: pone cada sonido en el tiempo y el lado correctos, graba el audio y ajusta el volumen para redes sociales.
+- **[Creador de episodios](serie/serie.mjs)**: copia la plantilla, cambia solo los datos del episodio y anota en qué etapa está, de pendiente a publicado.
+
+**Lo que viene incluido**
+
+- **[Demo 100 golpes](exemplo)**: muestra una cuadrícula que se enciende casilla por casilla, con contador y barra, en un video vertical de 20 segundos.
+- **[Sonido de la demo](exemplo/ferramentas/som.mjs)**: lee la misma lista de tiempos de la imagen y pone un golpe de madera en cada casilla que se enciende.
+- **[Planilla de episodios](serie/episodios.csv)**: trae cuatro episodios de ejemplo, con título, cantidad, color y forma, para que los cambies por los tuyos.
+- **[Ajustes de la serie](serie/serie.config.json)**: define qué carpeta es la plantilla, dónde se crean los episodios y qué queda fuera de la copia.
+- **[Copiador del kit](copiar-kit.mjs)**: lleva el reloj y los sonidos a otro proyecto tuyo de video en HyperFrames, que hace video con código.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién |

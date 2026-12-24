@@ -112,7 +112,7 @@
   table.t th{font-family:Sora;color:var(--amb);font-weight:600}
   .aviso{border-left:3px solid var(--amb);background:var(--card);padding:14px 16px;border-radius:0 12px 12px 0;color:var(--mut);margin-top:18px}
   @media(max-width:600px){table.t,table.t tbody,table.t tr,table.t td{display:block;width:100%} table.t tr:first-child{display:none} table.t tr{padding:10px 0;border-bottom:1px solid var(--line)} table.t td{border:none;padding:2px 0} table.t td code{overflow-wrap:normal;word-break:break-word}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -150,7 +150,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In brief</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>In video made with code, the most common problem is things falling out of sync: the sound arrives a little early, the number on screen does not match the animation, and each new episode requires changing everything again. This kit brings together three ideas that solve this: <strong>one clock</strong> (a list of timed events that the image, counter, and sound read), <strong>sound made with code</strong> (beats, clicks, and thuds generated on the fly, without a sound effects library), and <strong>a series changed with one line</strong> (each episode is a copy of the template where only one file changes). It includes a ready-to-use demo in HyperFrames. To use it: Node.js and ffmpeg.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="One list controls the image, counter, and sound; a new episode means changing one line" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -228,6 +228,45 @@
 ]);
 <span class="c">// in the picture:  R.contar(t, 'batida')  →  the counter number</span>
 <span class="c">// in the sound:   for (const e of R.eventos) mix.poe(batida(s), e.t, 0)</span></pre>
+</div></section>
+
+<!-- SEM-IA: Som, episódios e vídeo são feitos por programas no seu computador, sem chamar IA nem API paga. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what you need to have</h2>
+<p class="sub">Nothing: the guide and the kit are free and open source. You need a computer with Node.js, git, and ffmpeg, which are free, and an internet connection to download the pieces. There is no subscription, no credits, and no usage fees.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 What you use</h3><p>Node.js generates the sound and creates the episodes, ffmpeg adjusts the sound volume, and HyperFrames assembles the video. Everything runs on your computer, without using any AI.</p></div>
+</div>
+<p class="cu-n">If you prefer to ask an AI to write or adapt the code, that is optional and counts against the limit of your plan with it.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you make videos with code in which the image, counter, and sound follow the same list of timed events, and create new episodes from a template. You get everything in the list below. The pieces live in a single folder and run on your computer, with Node.js and ffmpeg; you can use them directly or ask your AI to use them.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>One clock</strong><span>keeps the video's events in a list and tells you, at any moment, how many have passed and which one comes next.</span></div></li>
+<li><div><strong>Rhythms and fixed randomness</strong><span>spreads the beats out at a steady pace, speeding up or slowing down, and repeats the same random result every time.</span></div></li>
+<li><div><strong>Sounds made with code</strong><span>generates seven sounds, such as beat, slice, click, thud, and plop, without a sound effects library.</span></div></li>
+<li><div><strong>Mixing desk</strong><span>places each sound at the right time and on the right side, records the audio, and adjusts the volume for social media.</span></div></li>
+<li><div><strong>Episode creator</strong><span>copies the template, changes only the episode's data, and notes which stage it is in, from pending to published.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>100 beats demo</strong><span>shows a grid that lights up cell by cell, with a counter and a bar, in a 20-second vertical video.</span></div></li>
+<li><div><strong>Demo sound</strong><span>reads the same list of timed events as the image and puts a wooden beat on each cell that lights up.</span></div></li>
+<li><div><strong>Episode spreadsheet</strong><span>comes with four sample episodes, with title, quantity, color, and shape, for you to replace with your own.</span></div></li>
+<li><div><strong>Series settings</strong><span>defines which folder is the template, where episodes are created, and what is left out of the copy.</span></div></li>
+<li><div><strong>Kit copier</strong><span>brings the clock and the sounds into another HyperFrames video project of yours, a tool that makes video with code.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
